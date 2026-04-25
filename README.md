@@ -30,5 +30,3 @@ source venv/bin/activate
 python3 app.py
 
 
-
-API token(https://www.football-data.org/)	3af4fbd398b348c38a25a7168841ca49
